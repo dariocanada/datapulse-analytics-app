@@ -89,17 +89,17 @@ export default function Sidebar({ activeTab, setActiveTab, hasData }) {
         </nav>
       </div>
 
-      {/* Sale Info Box */}
+      {/* Privacy & Security Badge Box */}
       <div className="glass-card" style={{ padding: '16px', borderRadius: '14px', background: 'rgba(56, 189, 248, 0.06)' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-          <Tag size={16} color="#34d399" />
-          <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#f8fafc' }}>Licencia Comercial</span>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '6px' }}>
+          <Zap size={16} color="#38bdf8" />
+          <span style={{ fontSize: '0.8rem', fontWeight: '700', color: '#f8fafc' }}>Procesamiento Privado</span>
         </div>
-        <div style={{ fontSize: '1.25rem', fontWeight: '800', color: '#38bdf8' }}>
-          $149 - $299 USD
+        <div style={{ fontSize: '1.05rem', fontWeight: '800', color: '#34d399' }}>
+          100% Client-Side
         </div>
         <p style={{ fontSize: '0.72rem', color: '#94a3b8', marginTop: '4px' }}>
-          Valor estimado para publicar en <strong>IndieMaker</strong> o CodeCanyon.
+          Tus archivos CSV nunca salen de tu navegador. Seguridad y privacidad garantizada.
         </p>
       </div>
     </aside>
